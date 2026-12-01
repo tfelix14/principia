@@ -1,16 +1,15 @@
 # Principia
 
-MIT-Style Textbook Exercise Workbench, LaTeX Verifier & Academic Paper Generator.
+A textbook exercise workbench for uploading textbook questions, solving them in-app with LaTeX, and exporting formatted papers.
 
 ![Principia Screenshot](docs/screenshot.png)
 
 ## Features
 
-- **Exercise Workbench** — Organize textbooks, chapters, and problem sets by subject and course.
-- **LaTeX Rendering & Verification** — Live math display powered by KaTeX with built-in LaTeX equivalence checking and grading.
-- **PDF Textbook Inspector** — Import PDF textbooks and extract exercises directly using `pdfjs-dist`.
+- **Upload Textbook Questions** — Import PDF textbooks and extract exercises into organized subjects, courses, and chapters.
+- **Solve with LaTeX** — Write and verify solutions using live KaTeX math rendering and built-in LaTeX equivalence checking.
 - **Graph Sketchpad** — Built-in sketchpad for plotting and visual problem solving.
-- **Paper Preview & Compiler** — Compile worked solutions into formatted academic paper previews.
+- **Output a Paper** — Compile worked solutions into a clean, formatted paper preview.
 - **Desktop App** — Runs in the browser via Vite or as a standalone desktop window with Electron.
 
 ## Tech Stack
